@@ -1,0 +1,18 @@
+replicaCount: 1
+
+image:
+  repository: subhash45/encode-decode-web-app
+  tag: "latest"
+  pullPolicy: IfNotPresent
+
+service:
+  type: NodePort
+  port: 5000
+
+resources:
+  requests:
+    cpu: 100m
+    memory: 128Mi
+  limits:
+    cpu: 300m
+    memory: 256Mi
